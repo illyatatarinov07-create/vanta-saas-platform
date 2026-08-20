@@ -1,0 +1,1090 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VANTA — Performance Intelligence Platform</title>
+  <meta name="description" content="VANTA helps modern teams understand their marketing, sales and product performance in one clear platform.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Sticky Top Navigation -->
+  <header class="header" id="site-header">
+    <div class="header-inner">
+      <a href="#hero" class="brand-logo" aria-label="VANTA Homepage">
+        <span class="logo-mark"></span>
+        <span class="logo-text">VANTA</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#overview" class="nav-link">Product</a>
+        <a href="#solutions" class="nav-link">Solutions</a>
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#pricing" class="nav-link">Pricing</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-ghost" id="open-login-btn">Log in</button>
+        <button type="button" class="btn btn-primary" id="header-cta-btn">Start free</button>
+        <button type="button" class="hamburger-btn" id="hamburger-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Navigation -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <div class="mobile-drawer-content">
+        <div class="drawer-header">
+          <span class="mono-label">NAVIGATION / INDEX</span>
+          <span class="system-status"><span class="status-dot"></span>LIVE V2.6.4</span>
+        </div>
+        <nav class="mobile-nav" aria-label="Mobile Navigation">
+          <a href="#overview" class="mobile-nav-link"><span>01</span> Product</a>
+          <a href="#solutions" class="mobile-nav-link"><span>02</span> Solutions</a>
+          <a href="#features" class="mobile-nav-link"><span>03</span> Features</a>
+          <a href="#pricing" class="mobile-nav-link"><span>04</span> Pricing</a>
+          <a href="#faq" class="mobile-nav-link"><span>05</span> FAQ</a>
+        </nav>
+        <div class="mobile-drawer-footer">
+          <button type="button" class="btn btn-secondary w-full" id="mobile-login-btn">Log in to dashboard</button>
+          <button type="button" class="btn btn-primary w-full" id="mobile-cta-btn">Start 14-day trial</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="container">
+        <div class="hero-header">
+          <div class="section-label-group">
+            <span class="badge-mono">PERFORMANCE INTELLIGENCE / 01</span>
+            <span class="live-pill"><span class="pulse-indicator"></span>REAL-TIME SYNC ACTIVE</span>
+          </div>
+
+          <h1 class="hero-title">
+            SEE WHAT<br>
+            MOVES YOUR BUSINESS.
+          </h1>
+
+          <div class="hero-subgrid">
+            <p class="hero-subtext">
+              VANTA brings your marketing, sales and product data into one clear operating view. No disconnected dashboards. No guesswork.
+            </p>
+            <div class="hero-cta-group">
+              <button type="button" class="btn btn-primary btn-lg" id="hero-start-btn">START FREE</button>
+              <a href="#interactive-demo" class="btn btn-secondary btn-lg">VIEW PRODUCT <span class="arrow-icon">→</span></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- HERO INTERACTIVE PRODUCT VISUAL (DASHBOARD PREVIEW) -->
+        <div class="dashboard-shell" id="interactive-demo">
+          <div class="dashboard-topbar">
+            <div class="topbar-left">
+              <div class="window-controls">
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+              </div>
+              <span class="topbar-divider"></span>
+              <div class="search-indicator">
+                <span class="search-icon">⌕</span>
+                <span class="search-placeholder">Search metrics, pipelines, cohorts... (⌘K)</span>
+              </div>
+            </div>
+
+            <div class="topbar-right">
+              <div class="timeframe-selector" role="group" aria-label="Select Timeframe">
+                <button type="button" class="time-btn" data-period="7d">7 DAYS</button>
+                <button type="button" class="time-btn active" data-period="30d">30 DAYS</button>
+                <button type="button" class="time-btn" data-period="90d">90 DAYS</button>
+              </div>
+              <div class="live-status-chip">
+                <span class="status-dot"></span>
+                <span>SYNCED</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="dashboard-body">
+            <!-- Metric KPI Selector Cards -->
+            <div class="metric-cards-grid">
+              <button type="button" class="metric-card active" data-metric="revenue">
+                <div class="metric-card-header">
+                  <span class="metric-name">Revenue</span>
+                  <span class="metric-tag">RECURRING</span>
+                </div>
+                <div class="metric-val" id="metric-val-revenue">$284,920</div>
+                <div class="metric-trend positive" id="metric-trend-revenue">
+                  <span class="trend-arrow">↑</span> +18.4% <span class="trend-period">vs prev period</span>
+                </div>
+              </button>
+
+              <button type="button" class="metric-card" data-metric="users">
+                <div class="metric-card-header">
+                  <span class="metric-name">Active Users</span>
+                  <span class="metric-tag">DAILY</span>
+                </div>
+                <div class="metric-val" id="metric-val-users">18,429</div>
+                <div class="metric-trend positive" id="metric-trend-users">
+                  <span class="trend-arrow">↑</span> +12.1% <span class="trend-period">vs prev period</span>
+                </div>
+              </button>
+
+              <button type="button" class="metric-card" data-metric="conversion">
+                <div class="metric-card-header">
+                  <span class="metric-name">Conversion Rate</span>
+                  <span class="metric-tag">FUNNEL</span>
+                </div>
+                <div class="metric-val" id="metric-val-conversion">4.82%</div>
+                <div class="metric-trend positive" id="metric-trend-conversion">
+                  <span class="trend-arrow">↑</span> +0.64% <span class="trend-period">vs prev period</span>
+                </div>
+              </button>
+
+              <button type="button" class="metric-card" data-metric="cac">
+                <div class="metric-card-header">
+                  <span class="metric-name">Customer Acquisition</span>
+                  <span class="metric-tag">BLENDED</span>
+                </div>
+                <div class="metric-val" id="metric-val-cac">$42.80</div>
+                <div class="metric-trend favorable" id="metric-trend-cac">
+                  <span class="trend-arrow">↓</span> -8.2% <span class="trend-period">CAC efficiency</span>
+                </div>
+              </button>
+            </div>
+
+            <!-- Dynamic SVG Chart Canvas -->
+            <div class="chart-container">
+              <div class="chart-header">
+                <div>
+                  <h2 class="chart-title" id="chart-main-title">Gross Revenue Trajectory</h2>
+                  <p class="chart-subtitle" id="chart-sub-label">Consolidated pipeline and payment processor telemetry</p>
+                </div>
+                <div class="chart-legend">
+                  <span class="legend-item"><span class="legend-dot primary"></span>Current Period</span>
+                  <span class="legend-item"><span class="legend-dot secondary"></span>Prior Benchmark</span>
+                </div>
+              </div>
+
+              <div class="svg-chart-wrapper">
+                <svg id="primary-chart-svg" viewBox="0 0 900 280" preserveAspectRatio="none" aria-label="Interactive performance line chart">
+                  <defs>
+                    <linearGradient id="chartGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                      <stop offset="0%" stop-color="#171717" stop-opacity="0.12" />
+                      <stop offset="100%" stop-color="#171717" stop-opacity="0.00" />
+                    </linearGradient>
+                  </defs>
+
+                  <!-- Grid Lines -->
+                  <g class="chart-grid">
+                    <line x1="40" y1="40" x2="880" y2="40" />
+                    <line x1="40" y1="100" x2="880" y2="100" />
+                    <line x1="40" y1="160" x2="880" y2="160" />
+                    <line x1="40" y1="220" x2="880" y2="220" />
+                  </g>
+
+                  <!-- Baseline Benchmark Path -->
+                  <path id="chart-path-benchmark" class="chart-path-benchmark" d="" />
+                  <!-- Dynamic Area Gradient -->
+                  <path id="chart-path-area" class="chart-path-area" d="" />
+                  <!-- Dynamic Primary Line -->
+                  <path id="chart-path-main" class="chart-path-main" d="" />
+                  <!-- Dynamic Interactive Points Container -->
+                  <g id="chart-points-group"></g>
+                </svg>
+
+                <div class="chart-axis-labels" id="chart-x-labels">
+                  <span>W1</span>
+                  <span>W2</span>
+                  <span>W3</span>
+                  <span>W4</span>
+                </div>
+
+                <div id="chart-tooltip" class="chart-tooltip" aria-hidden="true">
+                  <div class="tooltip-date" id="tooltip-date">Oct 14</div>
+                  <div class="tooltip-val" id="tooltip-val">$284,920</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Sub-dashboard Diagnostic Deck -->
+            <div class="dashboard-subdeck">
+              <div class="subdeck-panel">
+                <div class="panel-header">
+                  <span class="mono-label">TOP ACQUISITION CHANNELS</span>
+                  <span class="mono-val">CONV. RATIO</span>
+                </div>
+                <div class="channel-row">
+                  <div class="channel-info">
+                    <span class="channel-index">01</span>
+                    <span class="channel-name">Direct API & Organic Engine</span>
+                  </div>
+                  <div class="channel-bar-wrap">
+                    <div class="channel-bar" style="width: 78%;"></div>
+                  </div>
+                  <span class="channel-metric">6.4%</span>
+                </div>
+                <div class="channel-row">
+                  <div class="channel-info">
+                    <span class="channel-index">02</span>
+                    <span class="channel-name">Performance Search & Retargeting</span>
+                  </div>
+                  <div class="channel-bar-wrap">
+                    <div class="channel-bar" style="width: 54%;"></div>
+                  </div>
+                  <span class="channel-metric">4.8%</span>
+                </div>
+                <div class="channel-row">
+                  <div class="channel-info">
+                    <span class="channel-index">03</span>
+                    <span class="channel-name">Partner Ecosystem & Referrals</span>
+                  </div>
+                  <div class="channel-bar-wrap">
+                    <div class="channel-bar" style="width: 41%;"></div>
+                  </div>
+                  <span class="channel-metric">3.2%</span>
+                </div>
+              </div>
+
+              <div class="subdeck-panel">
+                <div class="panel-header">
+                  <span class="mono-label">PERFORMANCE ANOMALIES</span>
+                  <span class="mono-val">REAL-TIME</span>
+                </div>
+                <div class="anomaly-list">
+                  <div class="anomaly-item">
+                    <span class="anomaly-status positive"></span>
+                    <div class="anomaly-body">
+                      <span class="anomaly-title">Conversion surge on Enterprise Plan</span>
+                      <span class="anomaly-meta">+24% above 90-day moving average</span>
+                    </div>
+                    <span class="anomaly-time">12m ago</span>
+                  </div>
+                  <div class="anomaly-item">
+                    <span class="anomaly-status neutral"></span>
+                    <div class="anomaly-body">
+                      <span class="anomaly-title">CAC stabilized across Core Paid segment</span>
+                      <span class="anomaly-meta">Effective payback reduced to 4.2 mo</span>
+                    </div>
+                    <span class="anomaly-time">1h ago</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST BAR -->
+    <section class="trust-section" aria-label="Trusted Companies">
+      <div class="container">
+        <div class="trust-container">
+          <span class="trust-label">TRUSTED BY TEAMS THAT MOVE FAST</span>
+          <div class="trust-logos-grid">
+            <div class="trust-logo-item">
+              <span class="logo-text-bold">NORTH</span>
+              <span class="logo-sub">SYSTEMS</span>
+            </div>
+            <div class="trust-logo-item">
+              <span class="logo-text-bold">KINETIC</span>
+              <span class="logo-sub">LABS</span>
+            </div>
+            <div class="trust-logo-item">
+              <span class="logo-text-bold">MOTION</span>
+              <span class="logo-sub">HQ</span>
+            </div>
+            <div class="trust-logo-item">
+              <span class="logo-text-bold">FRAME</span>
+              <span class="logo-sub">ANALYTICS</span>
+            </div>
+            <div class="trust-logo-item">
+              <span class="logo-text-bold">ARC</span>
+              <span class="logo-sub">DATA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCT OVERVIEW -->
+    <section class="overview-section" id="overview">
+      <div class="container">
+        <div class="section-intro-grid">
+          <div>
+            <span class="badge-mono">ARCHITECTURE / 02</span>
+            <h2 class="section-heading">
+              ONE VIEW.<br>
+              BETTER DECISIONS.
+            </h2>
+          </div>
+          <div class="intro-description-wrap">
+            <p class="intro-lead">
+              Connect the numbers that matter and understand what is actually driving growth. VANTA eliminates siloed spreadsheets and replaces guesswork with clear operating truth.
+            </p>
+            <div class="callout-badges-row">
+              <span class="callout-pill">REAL-TIME DATA</span>
+              <span class="callout-pill">CUSTOM REPORTS</span>
+              <span class="callout-pill">TEAM INSIGHTS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="overview-cards-grid">
+          <div class="overview-card">
+            <div class="card-num">01</div>
+            <h3 class="card-title">Unified Signal Ingestion</h3>
+            <p class="card-text">
+              Ingest behavioral events, billing webhooks, and ad campaign spend into a normalized data lake without data engineering overhead.
+            </p>
+            <div class="card-visual-pill">
+              <code>API_INGEST: 1,840 events/sec</code>
+            </div>
+          </div>
+
+          <div class="overview-card">
+            <div class="card-num">02</div>
+            <h3 class="card-title">Algorithmic Attribution</h3>
+            <p class="card-text">
+              Track multi-touch conversion funnels from first click to subscription expansion with zero privacy degradation or cookie decay.
+            </p>
+            <div class="card-visual-pill">
+              <code>CONFIDENCE_SCORE: 99.4%</code>
+            </div>
+          </div>
+
+          <div class="overview-card">
+            <div class="card-num">03</div>
+            <h3 class="card-title">Continuous Execution Feed</h3>
+            <p class="card-text">
+              Auto-generate narrative summaries and variance reports delivered directly to your leadership team's Slack and executive email.
+            </p>
+            <div class="card-visual-pill">
+              <code>CADENCE: AUTOMATED DAILY 07:00</code>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES SECTION (4 UNIQUE EDITORIAL BLOCKS) -->
+    <section class="features-section" id="features">
+      <div class="container">
+        <div class="features-header">
+          <span class="badge-mono">CAPABILITIES / 03</span>
+          <h2 class="section-heading">BUILT FOR THE WAY TEAMS WORK.</h2>
+          <p class="features-lead">Four specialized operating engines packaged into a coherent system.</p>
+        </div>
+
+        <div class="features-editorial-grid">
+          <!-- 01 LIVE ANALYTICS -->
+          <article class="feature-card feature-card-large">
+            <div class="feature-meta">
+              <span class="feature-idx">01</span>
+              <span class="feature-tag">CORE ENGINE</span>
+            </div>
+            <h3 class="feature-title">LIVE ANALYTICS</h3>
+            <p class="feature-desc">
+              Continuous event stream with sub-second recalculation. Watch conversion dips and revenue spikes unfold in real time.
+            </p>
+            
+            <div class="feature-demo-box live-stream-box">
+              <div class="live-stream-header">
+                <span class="mono-label">STREAM: INCOMING EVENT BUS</span>
+                <span class="pulse-indicator"></span>
+              </div>
+              <div class="mini-sparkline-row">
+                <div class="sparkline-bar-group">
+                  <div class="s-bar" style="height: 35%;"></div>
+                  <div class="s-bar" style="height: 55%;"></div>
+                  <div class="s-bar" style="height: 75%;"></div>
+                  <div class="s-bar" style="height: 40%;"></div>
+                  <div class="s-bar" style="height: 90%;"></div>
+                  <div class="s-bar" style="height: 65%;"></div>
+                  <div class="s-bar" style="height: 100%;"></div>
+                </div>
+                <div class="sparkline-stat">
+                  <span class="s-num">98.92%</span>
+                  <span class="s-label">UPTIME SYNC</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02 CUSTOM REPORTING -->
+          <article class="feature-card">
+            <div class="feature-meta">
+              <span class="feature-idx">02</span>
+              <span class="feature-tag">EXPLORATION</span>
+            </div>
+            <h3 class="feature-title">CUSTOM REPORTING</h3>
+            <p class="feature-desc">
+              Drag-and-drop attribution modeling, cohort retention grids, and automated CAC payback calculations.
+            </p>
+
+            <div class="feature-demo-box table-preview-box">
+              <table class="mini-table">
+                <thead>
+                  <tr>
+                    <th>COHORT</th>
+                    <th>RETENTION</th>
+                    <th>LTV</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Q1 ENTERPRISE</td>
+                    <td><span class="table-pill positive">94.2%</span></td>
+                    <td>$18,400</td>
+                  </tr>
+                  <tr>
+                    <td>Q2 MID-MARKET</td>
+                    <td><span class="table-pill">78.8%</span></td>
+                    <td>$9,200</td>
+                  </tr>
+                  <tr>
+                    <td>Q3 SELF-SERVE</td>
+                    <td><span class="table-pill">64.5%</span></td>
+                    <td>$2,850</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <!-- 03 SMART ALERTS -->
+          <article class="feature-card">
+            <div class="feature-meta">
+              <span class="feature-idx">03</span>
+              <span class="feature-tag">INTELLIGENCE</span>
+            </div>
+            <h3 class="feature-title">SMART ALERTS</h3>
+            <p class="feature-desc">
+              Heuristic anomaly detection alerts your team when key business thresholds drift before revenue is lost.
+            </p>
+
+            <div class="feature-demo-box alert-preview-box">
+              <div class="alert-mock">
+                <div class="alert-mock-top">
+                  <span class="alert-badge">ANOMALY TRIGGER</span>
+                  <span class="alert-time">NOW</span>
+                </div>
+                <div class="alert-mock-text">
+                  Checkout abandonment dropped <strong>-4.2%</strong> following release v2.6
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04 TEAM COLLABORATION & ACTIVITY FEED -->
+          <article class="feature-card feature-card-large">
+            <div class="feature-meta">
+              <span class="feature-idx">04</span>
+              <span class="feature-tag">ALIGNMENT</span>
+            </div>
+            <h3 class="feature-title">TEAM COLLABORATION</h3>
+            <p class="feature-desc">
+              Comment directly on anomalies, pin shared charts to workspace feeds, and assign action items directly from metrics.
+            </p>
+
+            <div class="feature-demo-box activity-feed-box">
+              <div class="feed-header">
+                <span class="mono-label">WORKSPACE ACTIVITY FEED</span>
+                <span class="status-dot"></span>
+              </div>
+              <div class="feed-list">
+                <div class="feed-item">
+                  <span class="feed-avatar">MC</span>
+                  <div class="feed-content">
+                    <span class="feed-author">Maya Chen</span>
+                    <span class="feed-action">Revenue target exceeded by +18.4%</span>
+                  </div>
+                  <span class="feed-time">2m ago</span>
+                </div>
+                <div class="feed-item">
+                  <span class="feed-avatar">AR</span>
+                  <div class="feed-content">
+                    <span class="feed-author">Alex Rivera</span>
+                    <span class="feed-action">New campaign launched: Q3 Scale Ops</span>
+                  </div>
+                  <span class="feed-time">18m ago</span>
+                </div>
+                <div class="feed-item">
+                  <span class="feed-avatar">LK</span>
+                  <div class="feed-content">
+                    <span class="feed-author">Liam Keller</span>
+                    <span class="feed-action">Conversion rate increased across Mobile Funnel</span>
+                  </div>
+                  <span class="feed-time">1h ago</span>
+                </div>
+                <div class="feed-item">
+                  <span class="feed-avatar">SY</span>
+                  <div class="feed-content">
+                    <span class="feed-author">System Bot</span>
+                    <span class="feed-action">Weekly executive digest generated & dispatched</span>
+                  </div>
+                  <span class="feed-time">3h ago</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOLUTIONS INTERACTIVE TABS -->
+    <section class="solutions-section" id="solutions">
+      <div class="container">
+        <div class="solutions-top">
+          <div>
+            <span class="badge-mono">WORKFLOWS / 04</span>
+            <h2 class="section-heading">
+              ONE PLATFORM.<br>
+              DIFFERENT TEAMS.
+            </h2>
+          </div>
+          <div class="tabs-nav" role="tablist" aria-label="Solutions By Role">
+            <button type="button" class="tab-btn active" role="tab" id="tab-marketing-btn" aria-selected="true" aria-controls="tab-marketing-content" data-tab="marketing">
+              MARKETING
+            </button>
+            <button type="button" class="tab-btn" role="tab" id="tab-product-btn" aria-selected="false" aria-controls="tab-product-content" data-tab="product">
+              PRODUCT
+            </button>
+            <button type="button" class="tab-btn" role="tab" id="tab-sales-btn" aria-selected="false" aria-controls="tab-sales-content" data-tab="sales">
+              SALES
+            </button>
+          </div>
+        </div>
+
+        <div class="solutions-tab-container">
+          <!-- MARKETING TAB CONTENT -->
+          <div class="tab-pane active" id="tab-marketing-content" role="tabpanel" aria-labelledby="tab-marketing-btn">
+            <div class="tab-pane-grid">
+              <div class="tab-text-side">
+                <span class="role-badge">GROWTH & DEMAND GENERATION</span>
+                <h3 class="pane-headline">Quantify true customer acquisition cost across every channel.</h3>
+                <p class="pane-text">
+                  Stop looking at disconnected ad manager dashboards. VANTA pulls ad spend, offline events, and customer conversions into a unified revenue attribution model.
+                </p>
+                <div class="solution-points">
+                  <div class="sol-point">
+                    <span class="sol-check">✓</span>
+                    <span>Multi-touch attribution modeling (Linear, First/Last, Time Decay)</span>
+                  </div>
+                  <div class="sol-point">
+                    <span class="sol-check">✓</span>
+                    <span>Real-time blended CAC & ROAS tracking across Google, Meta, & LinkedIn</span>
+                  </div>
+                  <div class="sol-point">
+                    <span class="sol-check">✓</span>
+                    <span>Automated campaign spend alerts when CPA crosses guardrails</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tab-visual-side">
+                <div class="kpi-box-grid">
+                  <div class="kpi-box">
+                    <span class="kpi-label">Campaign ROI</span>
+                    <span class="kpi-value">4.2x</span>
+                    <span class="kpi-change positive">↑ +0.8x vs last quarter</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-label">Blended Ad Spend</span>
+                    <span class="kpi-value">$64,200</span>
+                    <span class="kpi-change neutral">On budget (98%)</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-label">Marketing Sourced Pipeline</span>
+                    <span class="kpi-value">$1,240,000</span>
+                    <span class="kpi-change positive">↑ +22.4%</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-label">Avg. Conversion Rate</span>
+                    <span class="kpi-value">5.14%</span>
+                    <span class="kpi-change positive">↑ +0.9%</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- PRODUCT TAB CONTENT -->
+          <div class="tab-pane" id="tab-product-content" role="tabpanel" aria-labelledby="tab-product-btn">
+            <div class="tab-pane-grid">
+              <div class="tab-text-side">
+                <span class="role-badge">PRODUCT MANAGEMENT & UX</span>
+                <h3 class="pane-headline">Know which product features directly lead to expansion and retention.</h3>
+                <p class="pane-text">
+                  Combine product telemetry with financial outcomes. See how user cohorts interact with new features and how adoption correlates with net revenue retention.
+                </p>
+                <div class="solution-points">
+                  <div class="sol-point">
+                    <span class="sol-check">✓</span>
+                    <span>Automated cohort retention curves with granular behavioral filters</span>
+                  </div>
+                  <div class="sol-point">
+                    <span class="sol-check">✓</span>
+                    <span>Feature adoption velocity charts linked to subscription upgrades</span>
+                  </div>
+                  <div class="sol-point">
+                    <span class="sol-check">✓</span>
+                    <span>Funnel drop-off heatmaps and friction scoring</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tab-visual-side">
+                <div class="kpi-box-grid">
+                  <div class="kpi-box">
+                    <span class="kpi-label">Active Users (MAU)</span>
+                    <span class="kpi-value">48,920</span>
+                    <span class="kpi-change positive">↑ +14.2%</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-label">Day 30 Retention</span>
+                    <span class="kpi-value">64.8%</span>
+                    <span class="kpi-change positive">↑ +5.2% industry benchmark</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-label">Feature Adoption (v2.6)</span>
+                    <span class="kpi-value">79.2%</span>
+                    <span class="kpi-change positive">↑ Reached target in 8 days</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-label">Time to Value (TTV)</span>
+                    <span class="kpi-value">3.4 min</span>
+                    <span class="kpi-change favorable">↓ 42% faster onboarding</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- SALES TAB CONTENT -->
+          <div class="tab-pane" id="tab-sales-content" role="tabpanel" aria-labelledby="tab-sales-btn">
+            <div class="tab-pane-grid">
+              <div class="tab-text-side">
+                <span class="role-badge">REVENUE OPERATIONS & SALES</span>
+                <h3 class="pane-headline">Accurate pipeline velocity and rep efficiency in one clean view.</h3>
+                <p class="pane-text">
+                  Bring CRM data, product usage triggers, and contractual milestones together so sales leadership can forecast quarterly closes with mathematical certainty.
+                </p>
+                <div class="solution-points">
+                  <div class="sol-point">
+                    <span class="sol-check">✓</span>
+                    <span>Product-Qualified Lead (PQL) score generation based on live usage</span>
+                  </div>
+                  <div class="sol-point">
+                    <span class="sol-check">✓</span>
+                    <span>Stage-by-stage deal velocity and bottleneck inspection</span>
+                  </div>
+                  <div class="sol-point">
+                    <span class="sol-check">✓</span>
+                    <span>Automated quota attainment tracking with commission modeling</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tab-visual-side">
+                <div class="kpi-box-grid">
+                  <div class="kpi-box">
+                    <span class="kpi-label">Weighted Pipeline</span>
+                    <span class="kpi-value">$2,840,000</span>
+                    <span class="kpi-change positive">↑ +31.0% QoQ</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-label">Enterprise Win Rate</span>
+                    <span class="kpi-value">38.4%</span>
+                    <span class="kpi-change positive">↑ +6.1%</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-label">Avg. Sales Cycle</span>
+                    <span class="kpi-value">18.2 days</span>
+                    <span class="kpi-change favorable">↓ 4.6 days faster</span>
+                  </div>
+                  <div class="kpi-box">
+                    <span class="kpi-label">Expansion Revenue</span>
+                    <span class="kpi-value">$112,400</span>
+                    <span class="kpi-change positive">↑ 124% of plan</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section class="pricing-section" id="pricing">
+      <div class="container">
+        <div class="pricing-header">
+          <span class="badge-mono">COMMERCIAL / 05</span>
+          <h2 class="section-heading">PREDICTABLE PRICING FOR GROWING TEAMS.</h2>
+          <p class="pricing-lead">No seat penalties. Scale smoothly as your data volume expands.</p>
+
+          <div class="pricing-toggle-wrap">
+            <span class="toggle-label" id="toggle-label-monthly">Billed Monthly</span>
+            <button type="button" class="billing-switch" id="billing-toggle" role="switch" aria-checked="false" aria-label="Toggle annual billing discount">
+              <span class="switch-handle"></span>
+            </button>
+            <span class="toggle-label" id="toggle-label-yearly">
+              Billed Yearly <span class="discount-pill">SAVE 20%</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- STARTER -->
+          <div class="pricing-card">
+            <div class="plan-header">
+              <span class="plan-type">STARTER</span>
+              <p class="plan-desc">For early-stage startups and lean teams building their first analytics pipeline.</p>
+            </div>
+
+            <div class="plan-pricing">
+              <span class="currency">$</span>
+              <span class="price-value" id="price-starter">29</span>
+              <span class="price-period" id="period-starter">/ month</span>
+            </div>
+
+            <button type="button" class="btn btn-secondary w-full plan-btn" data-plan="Starter">START FREE TRIAL</button>
+
+            <div class="plan-features">
+              <span class="features-label">INCLUDED CAPABILITIES:</span>
+              <ul class="feature-list">
+                <li><span class="check-icon">✓</span> Up to 50,000 monthly tracked events</li>
+                <li><span class="check-icon">✓</span> 3 Team member accounts</li>
+                <li><span class="check-icon">✓</span> Standard 14-day data retention</li>
+                <li><span class="check-icon">✓</span> Core integrations (Stripe, PostHog, GA4)</li>
+                <li><span class="check-icon">✓</span> Daily automated digest reports</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- GROWTH (FEATURED) -->
+          <div class="pricing-card pricing-card-featured">
+            <div class="featured-badge">MOST POPULAR</div>
+            <div class="plan-header">
+              <span class="plan-type">GROWTH</span>
+              <p class="plan-desc">For fast-scaling companies requiring cross-department attribution and high throughput.</p>
+            </div>
+
+            <div class="plan-pricing">
+              <span class="currency">$</span>
+              <span class="price-value" id="price-growth">79</span>
+              <span class="price-period" id="period-growth">/ month</span>
+            </div>
+
+            <button type="button" class="btn btn-accent w-full plan-btn" data-plan="Growth">START FREE TRIAL</button>
+
+            <div class="plan-features">
+              <span class="features-label">EVERYTHING IN STARTER PLUS:</span>
+              <ul class="feature-list">
+                <li><span class="check-icon">✓</span> Up to 500,000 monthly tracked events</li>
+                <li><span class="check-icon">✓</span> Unlimited team members & role permissions</li>
+                <li><span class="check-icon">✓</span> 1-Year historical data retention</li>
+                <li><span class="check-icon">✓</span> Advanced multi-touch attribution engine</li>
+                <li><span class="check-icon">✓</span> Real-time Slack & Webhook anomaly alerts</li>
+                <li><span class="check-icon">✓</span> Custom SQL exploration & export API</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- SCALE -->
+          <div class="pricing-card">
+            <div class="plan-header">
+              <span class="plan-type">SCALE</span>
+              <p class="plan-desc">For high-volume multi-product enterprises needing bespoke ingestion and dedicated SLA.</p>
+            </div>
+
+            <div class="plan-pricing">
+              <span class="price-value custom-price">Custom</span>
+              <span class="price-period">tailored volume</span>
+            </div>
+
+            <button type="button" class="btn btn-secondary w-full plan-btn" data-plan="Scale">CONTACT SALES</button>
+
+            <div class="plan-features">
+              <span class="features-label">EVERYTHING IN GROWTH PLUS:</span>
+              <ul class="feature-list">
+                <li><span class="check-icon">✓</span> Unlimited monthly events & custom data lakes</li>
+                <li><span class="check-icon">✓</span> Dedicated VPC / On-premise deployment option</li>
+                <li><span class="check-icon">✓</span> 99.99% Guaranteed uptime SLA</li>
+                <li><span class="check-icon">✓</span> Custom data warehouse direct sync (Snowflake, BigQuery)</li>
+                <li><span class="check-icon">✓</span> Dedicated Solutions Engineer & 24/7 Priority Support</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIAL (EDITORIAL LAYOUT) -->
+    <section class="testimonial-section" aria-label="Customer Testimonial">
+      <div class="container">
+        <div class="testimonial-editorial">
+          <div class="testimonial-sidebar">
+            <span class="badge-mono">VERIFIED OUTCOME</span>
+            <div class="stat-highlight">
+              <span class="stat-num">+34%</span>
+              <span class="stat-caption">Executive reporting velocity</span>
+            </div>
+            <div class="stat-highlight">
+              <span class="stat-num">0 ms</span>
+              <span class="stat-caption">Cross-team attribution lag</span>
+            </div>
+          </div>
+
+          <div class="testimonial-quote-box">
+            <blockquote class="editorial-quote">
+              “VANTA replaced three separate dashboards for our team. We finally have one place to understand what is actually happening across product usage and marketing spend.”
+            </blockquote>
+
+            <div class="quote-author-meta">
+              <div class="author-details">
+                <span class="author-name">Maya Chen</span>
+                <span class="author-title">VP Growth, Northstar</span>
+              </div>
+              <div class="author-company-badge">
+                <span>NORTHSTAR SCALE OPS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ ACCORDION -->
+    <section class="faq-section" id="faq">
+      <div class="container">
+        <div class="faq-layout">
+          <div class="faq-header-side">
+            <span class="badge-mono">QUESTIONS & ANSWERS / 06</span>
+            <h2 class="section-heading">FREQUENTLY ASKED QUESTIONS.</h2>
+            <p class="faq-intro-text">
+              Everything you need to know about connecting your stack, team security, and trial policies.
+            </p>
+          </div>
+
+          <div class="faq-accordion" id="faq-accordion-group">
+            <!-- FAQ Item 1 -->
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-ans-1">
+                <span class="faq-question">What data can I connect?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel" id="faq-ans-1" hidden>
+                <div class="faq-answer-inner">
+                  VANTA supports out-of-the-box native integrations with major payment gateways (Stripe, Paddle), analytics engines (PostHog, Segment, Google Analytics 4), CRM pipelines (HubSpot, Salesforce), and advertising platforms (Meta Ads, Google Ads, LinkedIn Campaign Manager). You can also send arbitrary JSON payloads using our REST and GraphQL ingestion APIs.
+                </div>
+              </div>
+            </div>
+
+            <!-- FAQ Item 2 -->
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-ans-2">
+                <span class="faq-question">Can I try VANTA for free?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel" id="faq-ans-2" hidden>
+                <div class="faq-answer-inner">
+                  Yes. Every plan includes a 14-day fully unrestricted trial. No credit card is required to sign up. You can connect your live data sources and explore the complete suite of performance intelligence tools with zero commitment.
+                </div>
+              </div>
+            </div>
+
+            <!-- FAQ Item 3 -->
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-ans-3">
+                <span class="faq-question">Does VANTA support teams?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel" id="faq-ans-3" hidden>
+                <div class="faq-answer-inner">
+                  Yes, VANTA is engineered specifically for collaborative organizations. You can invite team members with granular role-based permissions (Admin, Analyst, Viewer), create private or public dashboard workspaces, and leave in-line comments directly attached to data spikes and anomalies.
+                </div>
+              </div>
+            </div>
+
+            <!-- FAQ Item 4 -->
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-ans-4">
+                <span class="faq-question">Can I export reports?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel" id="faq-ans-4" hidden>
+                <div class="faq-answer-inner">
+                  Yes. You can export any query, cohort, or chart to CSV, raw JSON, or presentation-ready high-resolution PDFs. Additionally, you can configure automated scheduled exports directly to your cloud storage buckets (AWS S3, Google Cloud Storage) or data warehouses.
+                </div>
+              </div>
+            </div>
+
+            <!-- FAQ Item 5 -->
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-ans-5">
+                <span class="faq-question">Is my data secure?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel" id="faq-ans-5" hidden>
+                <div class="faq-answer-inner">
+                  Security and data isolation are core to our architectural model. All data is encrypted both in transit (TLS 1.3) and at rest (AES-256). VANTA is SOC 2 Type II certified and fully compliant with GDPR and CCPA regulations. We never monetize or train models on customer operational data.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA SECTION -->
+    <section class="final-cta-section">
+      <div class="container">
+        <div class="cta-box">
+          <div class="cta-inner">
+            <span class="badge-mono cta-badge">GET STARTED / ZERO RISK</span>
+            <h2 class="cta-heading">
+              YOUR DATA IS ALREADY<br>
+              TELLING THE STORY.
+            </h2>
+            <p class="cta-sub">VANTA helps you read it. Connect your stack and see the full picture in minutes.</p>
+            
+            <form class="cta-form" id="final-cta-form" novalidate>
+              <div class="form-input-wrap">
+                <input type="email" class="cta-input" id="cta-email-input" placeholder="Enter your work email..." required>
+                <button type="submit" class="btn btn-accent cta-submit-btn">START FREE</button>
+              </div>
+              <span class="form-feedback" id="cta-feedback" aria-live="polite"></span>
+            </form>
+
+            <div class="cta-guarantees">
+              <span>● 14-day free trial</span>
+              <span>● No credit card needed</span>
+              <span>● Setup takes ~5 minutes</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div class="footer-brand-col">
+          <a href="#hero" class="brand-logo footer-logo">
+            <span class="logo-mark"></span>
+            <span class="logo-text">VANTA</span>
+          </a>
+          <p class="footer-tagline">
+            The performance intelligence operating system for modern business teams.
+          </p>
+          <div class="system-status-box">
+            <span class="status-dot"></span>
+            <span>All systems fully operational</span>
+          </div>
+        </div>
+
+        <div class="footer-links-grid">
+          <div class="footer-col">
+            <span class="footer-col-title">Product</span>
+            <ul>
+              <li><a href="#overview">Overview</a></li>
+              <li><a href="#interactive-demo">Live Preview</a></li>
+              <li><a href="#features">Capabilities</a></li>
+              <li><a href="#solutions">Integrations</a></li>
+              <li><a href="#pricing">Changelog</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <span class="footer-col-title">Solutions</span>
+            <ul>
+              <li><a href="#solutions">Marketing Teams</a></li>
+              <li><a href="#solutions">Product Teams</a></li>
+              <li><a href="#solutions">Sales Leadership</a></li>
+              <li><a href="#solutions">Growth Agencies</a></li>
+              <li><a href="#solutions">Enterprise</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <span class="footer-col-title">Pricing</span>
+            <ul>
+              <li><a href="#pricing">Starter Plan</a></li>
+              <li><a href="#pricing">Growth Plan</a></li>
+              <li><a href="#pricing">Scale Custom</a></li>
+              <li><a href="#faq">Billing FAQ</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <span class="footer-col-title">Company</span>
+            <ul>
+              <li><a href="#hero">About VANTA</a></li>
+              <li><a href="#hero">Security & SOC2</a></li>
+              <li><a href="#hero">Privacy Policy</a></li>
+              <li><a href="#hero">Terms of Service</a></li>
+              <li><a href="#hero">Contact Team</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom-row">
+        <span class="copyright">© 2026 VANTA Inc. All rights reserved.</span>
+        <div class="legal-links">
+          <a href="#hero">Privacy</a>
+          <span class="divider">/</span>
+          <a href="#hero">Terms</a>
+          <span class="divider">/</span>
+          <a href="#hero">Security</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- INTERACTIVE TOAST NOTIFICATION CONTAINER -->
+  <div class="toast-container" id="toast-container" aria-live="assertive"></div>
+
+  <!-- AUTH / ACTION DEMO MODAL -->
+  <div class="modal-overlay" id="auth-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="badge-mono" id="modal-subtitle">VANTA AUTH GATEWAY</span>
+          <h3 class="modal-title" id="modal-title">Log in to Workspace</h3>
+        </div>
+        <button type="button" class="modal-close-btn" id="modal-close-btn" aria-label="Close dialog">✕</button>
+      </div>
+      <div class="modal-body">
+        <form id="modal-auth-form">
+          <div class="form-group">
+            <label for="modal-email" class="form-label">Work Email</label>
+            <input type="email" id="modal-email" class="form-input" placeholder="name@company.com" required>
+          </div>
+          <div class="form-group">
+            <label for="modal-password" class="form-label">Password / SSO Token</label>
+            <input type="password" id="modal-password" class="form-input" placeholder="••••••••••••" required>
+          </div>
+          <button type="submit" class="btn btn-primary w-full" id="modal-submit-btn">CONTINUE TO WORKSPACE</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
